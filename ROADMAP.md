@@ -1,6 +1,6 @@
 # Roadmap
 
-Before validated binary release:
+Before a validated stable binary release:
 - Test exact v0.8.4-oss.2 binaries on physical Edge 540 and Edge 1050; verify settings entry, target editing, full-screen visuals, profile switching, LAP and no-data state.
 - Confirm public release checksum and license notices, and complete publication checklist.
 

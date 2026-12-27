@@ -1,11 +1,11 @@
 # Install ESROID / ESROID installieren
 
-Candidate v0.8.4-oss.2; device name **ESROID 0.8.4 OSS2**. Read devices.json and your exact model's README. Only Edge 540 and Edge 1050 have compiled candidates. This is a public source preview, not a validated binary release.
+Candidate v0.8.4-oss.2; device name **ESROID 0.8.4 OSS2**. Read devices.json and your exact model's README. Only Edge 540 and Edge 1050 have compiled candidates. This is an experimental public beta, not a validated stable release. Download the matching ZIP from [the beta release](https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2).
 
 ## English
 
 ### A. Install from a matching PRG
-1. Confirm the exact model. Use only its PRG: filenames are identical, binaries different. No public PRG is currently provided. A future GitHub Release will package the device-specific builds separately. Verify SHA-256 against the matching checksum file. Never copy a ZIP itself. If no matching binary is available, stop or build locally (CONTRIBUTING.md).
+1. Confirm the exact model. Use only its PRG: filenames are identical, binaries different. Download and extract the matching device ZIP from the beta release. The other model's PRG is incompatible. Verify SHA-256 against the matching checksum file. Never copy a ZIP itself. If no matching binary is available, stop or build locally (CONTRIBUTING.md).
 2. End and save any existing recording. Connect the Edge with a USB data cable.
 3. Windows: File Explorer → This PC → your Edge → internal storage (if shown) → Garmin → Apps. On macOS these Edge models use MTP and may not appear in Finder; use a compatible MTP file-transfer application from a trusted source or a Windows computer. Close other Garmin/MTP applications. Linux: use an MTP-capable file manager if available. If absent, try a different data cable or USB port; do not erase or format the device.
 4. Back up any existing same-named PRG and note its data-screen setup before replacing it. Copy only ESROIDOSS.prg to GARMIN/APPS. Other apps and older private builds have separate filenames/identities; do not delete files you do not recognize. Avoid configuring both builds in the same profile.
@@ -32,7 +32,7 @@ Candidate v0.8.4-oss.2; device name **ESROID 0.8.4 OSS2**. Read devices.json and
 
 ## Deutsch
 
-1. Genaues Garmin-Modell prüfen. Ausschließlich dessen PRG verwenden (Edge 540 ≠ 1050). ZIP am Computer entpacken; Prüfsumme abgleichen. Ist kein passender Build verfügbar, nicht installieren.
+1. Genaues Garmin-Modell prüfen. Ausschließlich dessen PRG verwenden (Edge 540 ≠ 1050). Passendes ZIP unter [Beta Downloads](https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2) herunterladen, am Computer entpacken und Prüfsumme abgleichen. Ist kein passender Build verfügbar, nicht installieren.
 2. Aktivität speichern und beenden. Garmin mit USB-Datenkabel verbinden. Unter Windows im Explorer „Dieser PC → Edge → interner Speicher (falls angezeigt) → Garmin → Apps“. Mac: beide Modelle verwenden MTP; Finder allein reicht häufig nicht; kompatibles MTP-Programm aus vertrauenswürdiger Quelle oder Windows verwenden. Unter Linux einen MTP-fähigen Dateimanager verwenden. Kein SDK für eine fertige PRG nötig.
 3. Vorhandene gleichnamige Datei sichern. Nur ESROIDOSS.prg nach GARMIN/APPS kopieren, Transfer abwarten, ggf. auswerfen, trennen und Garmin neu starten. Keine anderen Dateien löschen.
 4. Menü → Aktivitätsprofile → gewünschtes Profil → Datenseiten → Hinzufügen → Datenseite → Connect IQ → ESROID 0.8.4 OSS2. Eine Vollbildseite mit **einem Datenfeld** verwenden. Bei vorhandener Seite Layout/Datenfelder bearbeiten, beim 1050 ggf. Zahnrad wählen. Beim 540 über Tasten auswählen.

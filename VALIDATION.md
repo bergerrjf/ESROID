@@ -1,6 +1,6 @@
 # Validation — v0.8.4-oss.2
 
-Built locally with Garmin Connect IQ SDK 9.3.1 and genuine local Edge 540 and Edge 1050 device packages. Both commands reported BUILD SUCCESSFUL, no warnings. Matching pre-release PRGs remain private and are not tracked in Git or publicly downloadable. Their checksums are recorded in the device documentation.
+Built locally with Garmin Connect IQ SDK 9.3.1 and genuine local Edge 540 and Edge 1050 device packages. Both commands reported BUILD SUCCESSFUL, no warnings. The exact pre-release PRGs are distributed as beta release assets (not tracked in Git). Their checksums are recorded in the device documentation.
 
 All ten host test suites passed, including Steps default, 31 values, final-step hold, reset and persisted selections; including 624 layout/font cases across documented field slots, both displays and themes, missing/zero power, extreme values and long time strings. These are JS adapters of original logic with mocked Garmin APIs and approximate native metrics. Font rendering is host generated, not actual screen capture.
 
@@ -17,7 +17,7 @@ Earlier private Edge 540 version has device-use history; this does not establish
 
 Direct single-product compile probe with the installed SDK returned exit 101: invalid device ID fenix3 (device package not installed). No PRG or simulator test. The watch supports API 1.4, while current ESROID requires API 3.2. See [legacy port notes](Garmin/Fenix3/README.md).
 
-## Release gate — on each device
+## Stable release gate — on each device
 - [ ] Install exact candidate (check SHA-256) with no existing recording.
 - [ ] Create/save full-screen field; restart device and confirm.
 - [ ] Native settings accessible (buttons on 540; touch on 1050).

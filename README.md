@@ -1,6 +1,6 @@
 # ESROID
 
-**Open Source · MIT** | **Garmin Connect IQ** | **v0.8.4-oss.2 (public source preview)**
+**Open Source · MIT** | **Garmin Connect IQ** | **v0.8.4-oss.2 (public beta)**
 
 **Open-source cycling power pacing for Garmin Connect IQ.**
 
@@ -33,13 +33,13 @@ Compatible with AI assistants that can read repository documentation, or accept 
 
 ## Devices
 
-| Device | Build status |
+| Device | Beta download |
 |---|---|
-| [Garmin Edge 540](Garmin/Edge540/README.md) | Compiled |
-| [Garmin Edge 1050](Garmin/Edge1050/README.md) | Compiled |
+| [Garmin Edge 540](Garmin/Edge540/README.md) | [Edge 540 ZIP](https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge540.zip) |
+| [Garmin Edge 1050](Garmin/Edge1050/README.md) | [Edge 1050 ZIP](https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge1050.zip) |
 | [Garmin fēnix 3](Garmin/Fenix3/README.md) | Planned — compile probe blocked |
 
-Physical-device validation of the current open-source builds is pending. Public source is available; downloadable validated binaries are not yet released. See [validation](VALIDATION.md).
+**Experimental beta:** both binaries compiled successfully and all host tests passed; the exact public OSS.2 builds have not yet been tested on physical devices or in the official Garmin simulator. Keep a working Garmin screen as backup and test while stationary before riding. See [release notes](https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2) and [validation](VALIDATION.md).
 
 ## What it does
 
@@ -64,7 +64,7 @@ Manual mode and additional programs are also available. The chart colors represe
 
 ## Quick start
 
-1. Build locally for your exact Garmin model, or use a verified device-specific release when available.
+1. Download and unzip the beta ZIP for your exact Garmin model. Verify the SHA-256 checksum in the ZIP.
 2. Copy the PRG file to GARMIN/APPS.
 3. Restart your Garmin.
 4. Add ESROID as a full-screen Connect IQ data field.

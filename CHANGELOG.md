@@ -1,10 +1,10 @@
 # Change log
 
-## v0.8.4-oss.2 — public source preview, 2026-12-27
+## v0.8.4-oss.2 — public beta, 2026-12-27
 - Steps is the default for fresh installations: 100–400 W in 10 W increments (31 targets), one per LAP, holds at final target. Manual and other previously selected programs remain unchanged.
 - Updated both device candidates, documentation and tests.
-- Streamlined README with display previews, blackbody-inspired Steps chart, Ask your AI prompt, and the original ESROID poster.
-- fēnix 3 direct compile probe blocked by missing local device package; no legacy binary. Edge PRGs unchanged by the documentation update.
+- Streamlined README with display previews, blackbody-inspired Steps chart, Ask your AI prompt, and the updated ESROID poster without fixed wattage.
+- fēnix 3 direct compile probe blocked by missing local device package; no legacy binary. Edge PRGs unchanged by the documentation update. The two compiled binaries are available as experimental prerelease assets; physical and official simulator tests remain pending.
 
 ## v0.8.4-oss.1 — draft, 2026-12-27
 - First proposed open-source distribution, derived from 0.8.4.

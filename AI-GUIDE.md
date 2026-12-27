@@ -10,8 +10,8 @@ Then ask whether the user already has an ESROID build or is installing for the f
 
 ## 2. Source of truth and evidence
 - Use the supplied release's own docs and devices.json; check exact release and filename and checksum, never make up a URL or select a binary just by filename.
-- Current edition v0.8.4-oss.2, device label ESROID 0.8.4 OSS2, public source preview. Both Edge PRGs compiled with Connect IQ SDK 9.3.1; no physical validation for these specific PRGs and no official simulator run. Host rendering/testing is not simulator evidence.
-- The source is public; this does not mean a validated binary is available. If no matching Release asset exists, tell the user. If the person already has the private archive, use its matching candidate only with explicit understanding that this is a test build. Otherwise guide them through a local build if they choose.
+- Current edition v0.8.4-oss.2, device label ESROID 0.8.4 OSS2, experimental public beta. Both Edge PRGs compiled with Connect IQ SDK 9.3.1; no physical validation for these specific PRGs and no official simulator run. Host rendering/testing is not simulator evidence.
+- The beta release is at https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2; both model-specific ZIPs are linked in devices.json. Explain that this is an unvalidated test build before installation. If no matching asset exists, tell the user; never use another model's binary. A local build is optional.
 - Users who already possess a PRG need no SDK or key. Follow INSTALL.md A through D in order; ask them to confirm completion at each stage. Do not erase existing data or settings. Do not ask for passwords, signing keys, SDK/device archives, FIT data or serial numbers.
 - If the user reports a different menu, ask for visible options or a privacy-redacted photo; use official Garmin instructions linked in INSTALL.md. Do not guess firmware menus. macOS MTP is not ordinary Finder disk access for either Edge. 
 - Work in a safe stationary position, never configure while cycling. Maintain a working Garmin screen as backup.

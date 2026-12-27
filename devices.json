@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release": "v0.8.4-oss.2",
-  "status": "public_source_preview",
+  "status": "public_beta",
   "app_label": "ESROID 0.8.4 OSS2",
   "application_id": "1a8dab9adb6e4266a552779921072d04",
   "license_code": "MIT",
@@ -24,9 +24,10 @@
       "candidate_file": null,
       "sha256": "ced493b6bd1a7801b923a262b2c8bf7eeca57750b6d0ed405f131cf496379281",
       "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge540.zip",
-      "public_download_url": null,
+      "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge540.zip",
       "usb": "MTP",
-      "install_location": "GARMIN/APPS"
+      "install_location": "GARMIN/APPS",
+      "status": "experimental_beta"
     },
     {
       "model": "Garmin Edge 1050",
@@ -45,9 +46,10 @@
       "candidate_file": null,
       "sha256": "1f8238c7d8d9673b2c09582db8ab776b3501617c48ce9be52055ece63ffda148",
       "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge1050.zip",
-      "public_download_url": null,
+      "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge1050.zip",
       "usb": "MTP",
-      "install_location": "GARMIN/APPS"
+      "install_location": "GARMIN/APPS",
+      "status": "experimental_beta"
     },
     {
       "model": "Garmin fēnix 3",
