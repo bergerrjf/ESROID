@@ -1,0 +1,5 @@
+project.manifest = manifest.xml
+base.sourcePath = source
+base.resourcePath = resources
+edge540.resourcePath = resources
+edge1050.resourcePath = resources-edge1050

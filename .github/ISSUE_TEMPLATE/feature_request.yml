@@ -1,0 +1,18 @@
+name: Feature or new device request
+description: Suggest an improvement or device port
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What problem should ESROID solve?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Exact device model (if relevant)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant SDK support, device constraints or reproducible evidence
+      description: Do not attach Garmin SDK files or private data.

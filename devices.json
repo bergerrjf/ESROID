@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "release": "v0.8.4-oss.2",
+  "status": "public_source_preview",
+  "app_label": "ESROID 0.8.4 OSS2",
+  "application_id": "1a8dab9adb6e4266a552779921072d04",
+  "license_code": "MIT",
+  "license_bitmap_fonts": "OFL-1.1",
+  "devices": [
+    {
+      "model": "Garmin Edge 540",
+      "device_id": "edge540",
+      "screen_px": [
+        246,
+        322
+      ],
+      "controls": "buttons",
+      "model_docs": "Garmin/Edge540/README.md",
+      "resources": "resources",
+      "compiled": true,
+      "compiler_sdk": "9.3.1",
+      "official_simulator": "not_run",
+      "physical_device": "pending",
+      "candidate_file": null,
+      "sha256": "ced493b6bd1a7801b923a262b2c8bf7eeca57750b6d0ed405f131cf496379281",
+      "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge540.zip",
+      "public_download_url": null,
+      "usb": "MTP",
+      "install_location": "GARMIN/APPS"
+    },
+    {
+      "model": "Garmin Edge 1050",
+      "device_id": "edge1050",
+      "screen_px": [
+        480,
+        800
+      ],
+      "controls": "touch",
+      "model_docs": "Garmin/Edge1050/README.md",
+      "resources": "resources-edge1050",
+      "compiled": true,
+      "compiler_sdk": "9.3.1",
+      "official_simulator": "not_run",
+      "physical_device": "pending",
+      "candidate_file": null,
+      "sha256": "1f8238c7d8d9673b2c09582db8ab776b3501617c48ce9be52055ece63ffda148",
+      "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge1050.zip",
+      "public_download_url": null,
+      "usb": "MTP",
+      "install_location": "GARMIN/APPS"
+    },
+    {
+      "model": "Garmin fēnix 3",
+      "device_id": "fenix3",
+      "model_docs": "Garmin/Fenix3/README.md",
+      "compiled": false,
+      "official_simulator": "not_run",
+      "physical_device": "not_run",
+      "candidate_file": null,
+      "sha256": null,
+      "public_download_url": null,
+      "status": "planned_legacy_port",
+      "screen_px": [
+        218,
+        218
+      ],
+      "display_shape": "round",
+      "display_colors": 16,
+      "max_connect_iq": "1.4",
+      "compile_probe": {
+        "date": "2026-12-27",
+        "sdk": "9.3.1",
+        "result": "blocked_missing_device_package",
+        "exit_code": 101,
+        "error": "ERROR: Invalid device id specified: 'fenix3'."
+      }
+    }
+  ],
+  "unsupported": [
+    "Edge 530",
+    "Magene",
+    "SIGMA",
+    "unlisted variants"
+  ],
+  "settings": {
+    "target_watts": {
+      "default": 300,
+      "min": 50,
+      "max": 1000,
+      "deltas": [
+        5,
+        -5,
+        25,
+        -25,
+        1,
+        -1
+      ],
+      "manual_auto_save": true,
+      "program_override": "current_lap_only",
+      "default_scope": "Manual"
+    },
+    "correction": {
+      "enabled_by_default": false,
+      "gain": 1.0,
+      "offset_w": 0.0,
+      "q": 0,
+      "scope": "activity_profile_id",
+      "snapshot": "first_valid_power_in_recording"
+    },
+    "display_style_default": "Modern",
+    "display_style_choices": [
+      "Modern",
+      "Classic Courier"
+    ],
+    "target_program_display_scope": "app_wide",
+    "default_program": "Steps"
+  },
+  "programs": [
+    {
+      "name": "Manual",
+      "watts": null,
+      "lap_advances": false
+    },
+    {
+      "name": "Steps",
+      "watts": [
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240,
+        250,
+        260,
+        270,
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        380,
+        390,
+        400
+      ],
+      "repeat": false,
+      "lap_advances": true,
+      "default": true
+    },
+    {
+      "name": "Schwelle",
+      "watts": [
+        200,
+        300,
+        160,
+        300,
+        160,
+        200
+      ],
+      "repeat": false
+    },
+    {
+      "name": "Wechsel",
+      "watts": [
+        360,
+        180
+      ],
+      "repeat": true
+    },
+    {
+      "name": "VO2max",
+      "watts": [
+        200,
+        360,
+        180,
+        360,
+        180,
+        360,
+        180,
+        360,
+        200
+      ],
+      "repeat": false
+    },
+    {
+      "name": "Gaisberg",
+      "watts": [
+        220,
+        320,
+        200
+      ],
+      "repeat": false
+    },
+    {
+      "name": "Z2",
+      "watts": [
+        220
+      ],
+      "repeat": false
+    }
+  ],
+  "docs": {
+    "ai": "AI-GUIDE.md",
+    "install": "INSTALL.md",
+    "validation": "VALIDATION.md",
+    "build": "CONTRIBUTING.md"
+  },
+  "future_platforms": [
+    {
+      "model": "COROS DURA 2 SOLAR",
+      "status": "roadmap_feasibility_only",
+      "native_build": false,
+      "public_download_url": null,
+      "candidate_file": null,
+      "model_docs": "COROS/DURA2Solar/README.md",
+      "on_device_sdk": "not_identified_publicly",
+      "workout_workaround": {
+        "status": "possible_not_device_tested",
+        "program": "Steps",
+        "target_type": "open",
+        "advance": "manual_lap",
+        "final_stage_behavior": "not_verified"
+      }
+    }
+  ]
+}

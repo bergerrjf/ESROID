@@ -1,0 +1,18 @@
+# Change log
+
+## v0.8.4-oss.2 — public source preview, 2026-12-27
+- Steps is the default for fresh installations: 100–400 W in 10 W increments (31 targets), one per LAP, holds at final target. Manual and other previously selected programs remain unchanged.
+- Updated both device candidates, documentation and tests.
+- Streamlined README with display previews, blackbody-inspired Steps chart, Ask your AI prompt, and the original ESROID poster.
+- fēnix 3 direct compile probe blocked by missing local device package; no legacy binary. Edge PRGs unchanged by the documentation update.
+
+## v0.8.4-oss.1 — draft, 2026-12-27
+- First proposed open-source distribution, derived from 0.8.4.
+- Separate application ID and PRG filename to avoid replacing private ESROID builds.
+- Neutral public calibration values and correction OFF by default per profile.
+- Newly generated OFL bitmap glyphs in classic Courier-style display, preserving layout metrics.
+- Shared code for Edge 540 and 1050; both compiled successfully.
+- Human and AI-oriented installation and configuration instructions, device metadata and host-test automation.
+- Physical-device and official-simulator validation for this candidate remain pending. No public release yet.
+
+Earlier private development builds are not included or modified.

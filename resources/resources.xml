@@ -1,0 +1,16 @@
+<resources>
+<bitmap id="Icon" filename="icon.svg"/>
+<string id="AppName">ESROID 0.8.4 OSS2</string>
+<font id="C17" filename="C17.fnt"/>
+<font id="C21" filename="C21.fnt"/>
+<font id="C26" filename="C26.fnt"/>
+<font id="C36" filename="C36.fnt"/>
+<font id="C48" filename="C48.fnt"/>
+<font id="C64" filename="C64.fnt"/>
+<font id="L12" filename="L12.fnt"/>
+<font id="L14" filename="L14.fnt"/>
+<font id="L16" filename="L16.fnt"/>
+<font id="L21" filename="L21.fnt"/>
+<font id="L26" filename="L26.fnt"/>
+<font id="N12" filename="N12.fnt"/>
+</resources>

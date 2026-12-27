@@ -1,0 +1,22 @@
+# ESROID
+
+> Open-source cycling power pacing for Garmin Connect IQ, MIT licensed code. A rainbow gauge, freely chosen target watts, manual or lap-stepped programs. Version v0.8.4-oss.2 is a public source preview; no validated binary release is available.
+
+## Start here
+- [Overview and Ask your AI](README.md)
+- [AI installation guide](AI-GUIDE.md)
+- [Exact model, release and settings metadata](devices.json)
+- [Installation in English and German](INSTALL.md)
+- [Evidence and testing status](VALIDATION.md)
+
+## Device-specific guides
+- [Garmin Edge 540](Garmin/Edge540/README.md): compiled candidate; physical and official simulator testing pending.
+- [Garmin Edge 1050](Garmin/Edge1050/README.md): compiled candidate; physical and official simulator testing pending.
+- [Garmin fēnix 3](Garmin/Fenix3/README.md): proposed port only, local compile probe blocked, no binary.
+
+## Developer resources
+- [Build and contribute](CONTRIBUTING.md)
+- [Licenses](THIRD_PARTY_NOTICES.md)
+- [Roadmap](ROADMAP.md)
+
+Always confirm exact model and OS before installation. Keep Correction OFF for normal power meters. No SDK or key needed for a prebuilt PRG. Do not invent download URLs or unsupported device builds.
