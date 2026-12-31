@@ -84,6 +84,12 @@ Contributions, new device ports and bug reports are welcome.
 
 [Source code](source/) · [Build instructions](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.cff)
 
+## Citation
+
+Berger, R. J. F. (2026). *ESROID: Open-source cycling power pacing* (v0.8.6-oss.1). Zenodo. [doi:10.5281/zenodo.25846037](https://doi.org/10.5281/zenodo.25846037).
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata. Cite the archived version used.
+
 ## License
 
 [MIT License](LICENSE). Open-source bitmap fonts under the [SIL Open Font License](THIRD_PARTY_NOTICES.md).

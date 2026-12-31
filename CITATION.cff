@@ -15,6 +15,8 @@ abstract: >-
 repository-code: "https://github.com/bergerrjf/ESROID"
 url: "https://github.com/bergerrjf/ESROID"
 version: "0.8.6-oss.1"
+date-released: 2026-12-31
+doi: "10.5281/zenodo.25846037"
 license: MIT
 keywords:
   - cycling
