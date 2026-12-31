@@ -1,5 +1,7 @@
 # ESROID
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25846037.svg)](https://doi.org/10.5281/zenodo.25846037)
+
 **Open Source · MIT** | **Garmin Connect IQ** | **v0.8.6-oss.1 (source beta)**
 
 **Open-source cycling power pacing for Garmin Connect IQ.**
