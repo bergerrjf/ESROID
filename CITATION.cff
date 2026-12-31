@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use ESROID or build on its pacing concept, please cite this software."
+type: software
+title: "ESROID: Open-source cycling power pacing"
+authors:
+  - family-names: Berger
+    given-names: "Raphael J. F."
+abstract: >-
+  ESROID is an AeroSpider open-source project for power-based pacing
+  on cycling computers. Its glanceable rainbow gauge visualizes
+  the deviation between current power and a freely adjustable target.
+  It includes lap-controlled power programs, Modern and Classic displays,
+  and optional power-meter correction. The initial implementation targets
+  Garmin Connect IQ.
+repository-code: "https://github.com/bergerrjf/ESROID"
+url: "https://github.com/bergerrjf/ESROID"
+license: MIT
+keywords:
+  - cycling
+  - pacing
+  - cycling power
+  - power meter
+  - data visualization
+  - Garmin Connect IQ
