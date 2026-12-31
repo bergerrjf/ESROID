@@ -1,6 +1,6 @@
 <resources>
 <bitmap id="Icon" filename="icon.svg"/>
-<string id="AppName">ESROID 0.8.4 OSS2</string>
+<string id="AppName">ESROID 0.8.6 OSS1</string>
 <font id="C17" filename="C17.fnt"/>
 <font id="C21" filename="C21.fnt"/>
 <font id="C26" filename="C26.fnt"/>

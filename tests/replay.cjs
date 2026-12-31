@@ -22,3 +22,15 @@ app.onTimerReset();send(200);assert(Math.abs(app.ride()-190)<1e-8);assert.equal(
 send(null);assert.equal(app.read()[0],null);send(0);assert.equal(app.read()[0],0);
 send(250);assert(app.read()[0]>0);app.compute({timerTime:(time-1)*1000,currentPower:null,timerState:1});assert.equal(app.read()[0],null);
 console.log('Lap, missing power, coasting, pause and activity calibration snapshot checks passed');
+
+// Real Panel callback sequence: changing from 295 W to 160 W at a LAP
+// must not contaminate the low phase with the high phase's rolling windows.
+settings=[1000,0,0,0];app.onTimerReset();
+for(let i=0;i<30;i++)send(295);
+assert.equal(app.read()[1],295);assert.equal(app.np(),295);
+app.onTimerLap();assert.equal(app.read()[1],null);assert.equal(app.np(),null);
+for(let i=0;i<29;i++)send(160);
+assert.equal(app.read()[1],160);assert.equal(app.np(),null);
+send(160);assert.equal(app.np(),160);assert.equal(app.read()[1],160);assert.equal(app.ride(),227.5);
+app.onTimerLap();assert.equal(app.np(),null);assert.equal(app.read()[1],null);
+console.log('295/160 W LAP callback sequence: average and NP reset independently of ride power');

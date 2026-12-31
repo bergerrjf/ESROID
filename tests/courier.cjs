@@ -15,7 +15,7 @@ const fit=Function('Rez','WatchUi',body+'return classicFont')({Fonts:load},{load
 function check(kind,w,h,s){const f=fit(dc,kind,w,h,s);assert(f,`Native fallback at Edge540: ${kind} ${w} ${h} ${s}`);assert(dc.getFontHeight(f)<=h&&dc.getTextWidthInPixels(s,f)<=w);return f;}
 for(const v of ['50','220','1000','--','9999'])check(1,78,51,v);
 for(const v of ['50','220','1000'])assert.equal(check(2,78,15,'NEXT '+v+' W'),'N12');
-for(const title of ['TARGET W','AVP','NP'])check(0,78,15,title);
+for(const title of ['TARGET W','LAP AVP','LAP NP'])check(0,78,15,title);
 for(const title of ['POWER W','CORR W'])check(0,238,16,title);
 for(const title of ['HR','LAP TIME'])check(0,117,15,title);
 for(const v of ['--','0','128','220','9999','8:24','10:59:59'])check(1,117,57,v);

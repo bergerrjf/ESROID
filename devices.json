@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "release": "v0.8.4-oss.2",
-  "status": "public_beta",
-  "app_label": "ESROID 0.8.4 OSS2",
+  "release": "v0.8.6-oss.1",
+  "status": "source_beta",
+  "app_label": "ESROID 0.8.6 OSS1",
   "application_id": "1a8dab9adb6e4266a552779921072d04",
   "license_code": "MIT",
   "license_bitmap_fonts": "OFL-1.1",
@@ -17,17 +17,29 @@
       "controls": "buttons",
       "model_docs": "Garmin/Edge540/README.md",
       "resources": "resources",
-      "compiled": true,
-      "compiler_sdk": "9.3.1",
+      "compiled": false,
+      "compiler_sdk": null,
       "official_simulator": "not_run",
       "physical_device": "pending",
       "candidate_file": null,
-      "sha256": "ced493b6bd1a7801b923a262b2c8bf7eeca57750b6d0ed405f131cf496379281",
-      "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge540.zip",
-      "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge540.zip",
+      "sha256": null,
+      "planned_release_asset": null,
+      "public_download_url": null,
       "usb": "MTP",
       "install_location": "GARMIN/APPS",
-      "status": "experimental_beta"
+      "status": "source_beta",
+      "previous_binary_beta": {
+        "compiled": true,
+        "compiler_sdk": "9.3.1",
+        "official_simulator": "not_run",
+        "physical_device": "pending",
+        "sha256": "ced493b6bd1a7801b923a262b2c8bf7eeca57750b6d0ed405f131cf496379281",
+        "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge540.zip",
+        "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge540.zip",
+        "status": "experimental_beta",
+        "release": "v0.8.4-oss.2",
+        "app_label": "ESROID 0.8.4 OSS2"
+      }
     },
     {
       "model": "Garmin Edge 1050",
@@ -39,17 +51,29 @@
       "controls": "touch",
       "model_docs": "Garmin/Edge1050/README.md",
       "resources": "resources-edge1050",
-      "compiled": true,
-      "compiler_sdk": "9.3.1",
+      "compiled": false,
+      "compiler_sdk": null,
       "official_simulator": "not_run",
       "physical_device": "pending",
       "candidate_file": null,
-      "sha256": "1f8238c7d8d9673b2c09582db8ab776b3501617c48ce9be52055ece63ffda148",
-      "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge1050.zip",
-      "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge1050.zip",
+      "sha256": null,
+      "planned_release_asset": null,
+      "public_download_url": null,
       "usb": "MTP",
       "install_location": "GARMIN/APPS",
-      "status": "experimental_beta"
+      "status": "source_beta",
+      "previous_binary_beta": {
+        "compiled": true,
+        "compiler_sdk": "9.3.1",
+        "official_simulator": "not_run",
+        "physical_device": "pending",
+        "sha256": "1f8238c7d8d9673b2c09582db8ab776b3501617c48ce9be52055ece63ffda148",
+        "planned_release_asset": "ESROID-v0.8.4-oss.2-Edge1050.zip",
+        "public_download_url": "https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge1050.zip",
+        "status": "experimental_beta",
+        "release": "v0.8.4-oss.2",
+        "app_label": "ESROID 0.8.4 OSS2"
+      }
     },
     {
       "model": "Garmin fēnix 3",
@@ -115,7 +139,15 @@
       "Classic Courier"
     ],
     "target_program_display_scope": "app_wide",
-    "default_program": "Steps"
+    "default_program": "Steps",
+    "wechsel_targets": {
+      "default_high_w": 295,
+      "default_low_w": 160,
+      "min": 50,
+      "max": 1000,
+      "scope": "app_wide",
+      "auto_save": true
+    }
   },
   "programs": [
     {
@@ -177,10 +209,11 @@
     {
       "name": "Wechsel",
       "watts": [
-        360,
-        180
+        295,
+        160
       ],
-      "repeat": true
+      "repeat": true,
+      "configurable": true
     },
     {
       "name": "VO2max",

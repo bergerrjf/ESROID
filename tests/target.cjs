@@ -1,4 +1,5 @@
-global.currentPlan=()=>({id:-1,adjust(v){storage.setValue("aim",v)}});
+let wechsel=[295,160],failWechsel=false;
+global.currentPlan=()=>({id:-1,adjust(v){storage.setValue("aim",v)},wechselValue(i){return wechsel[i]},setWechselTarget(i,v){if(failWechsel)return false;wechsel[i]=v;storage.setValue(i===0?'wechselHigh085':'wechselLow085',v);return true}});
 const assert=require('node:assert/strict');
 const src=require('fs').readFileSync(__dirname+'/../source/Adjust.mc','utf8');
 const helpers=src.slice(src.indexOf('function displayValue'),src.indexOf('class EditSettings'));
@@ -7,7 +8,7 @@ const create=Function('WatchUi','Storage','owner','k','v',helpers+code+'initiali
 let pops=0,writes=[];
 const storage={setValue:(k,v)=>writes.push([k,v])};
 const ui={requestUpdate(){},popView(){pops++},Menu2:class{items=[];addItem(x){this.items.push(x)}getItem(i){return this.items[i]}setTitle(){}},MenuItem:class{constructor(title,label,id){Object.assign(this,{title,label,id})}getId(){return this.id}setSubLabel(s){this.label=s}}};
-let owner={cfg:[1000,0,0,0],menu:new ui.Menu2(),refresh(){},setCalibration(k,v){this.cfg[k]=v;storage.setValue("calP1_123",this.cfg.slice());return true;}};
+let owner={cfg:[1000,0,0,0],menu:new ui.Menu2(),refresh(){},refreshWechsel(){this.wechselRefresh=(this.wechselRefresh||0)+1},setCalibration(k,v){this.cfg[k]=v;storage.setValue("calP1_123",this.cfg.slice());return true;}};
 owner.menu.addItem(new ui.MenuItem('Target W','225 W',7));
 const edit=(k,v)=>create(ui,storage,owner,k,v);
 let view=edit(7,225);
@@ -19,4 +20,13 @@ assert(view.menu.items.every(i=>i.label==='210 W'));assert.equal(owner.menu.item
 view=edit(7,55);press(-25);press(-5);assert.equal(writes.length,6);assert.equal(writes.at(-1)[1],50);
 view=edit(7,995);press(25);assert.equal(writes.at(-1)[1],1000);assert.equal(pops,0);
 view=edit(2,0);assert.deepEqual(view.menu.items.map(i=>i.id),[1,-1,10,-10]);press(1);assert.equal(owner.cfg[2],1);assert.equal(writes.at(-1)[0],'calP1_123');assert.equal(pops,0);assert.equal(writes.length,8);assert(view.menu.items.every(i=>i.label==='1'));press(-10);assert.equal(owner.cfg[2],-9);
-console.log('Target auto-save, bounds, labels and auto-saving calibration passed');
+view=edit(11,295);
+assert.deepEqual(view.menu.items.map(i=>i.id),[5,-5,25,-25,1,-1]);
+press(5);press(-25);press(1);assert.equal(wechsel[0],276);assert.equal(wechsel[1],160);assert.equal(writes.at(-1)[0],'wechselHigh085');
+assert(view.menu.items.every(i=>i.label==='276 W'));
+view=edit(12,160);press(25);assert.equal(wechsel[1],185);assert.equal(wechsel[0],276);assert.equal(writes.at(-1)[0],'wechselLow085');
+failWechsel=true;press(-5);assert.equal(wechsel[1],185);assert(view.menu.items.every(i=>i.label==='Not saved: 185 W'));failWechsel=false;
+view=edit(11,995);press(25);assert.equal(wechsel[0],1000);
+view=edit(12,55);press(-25);assert.equal(wechsel[1],50);
+assert.equal(owner.wechselRefresh,7);assert.equal(pops,0);
+console.log('Target/Wechsel auto-save, independent values, bounds, labels, write rejection and calibration passed');

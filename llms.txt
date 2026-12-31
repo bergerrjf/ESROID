@@ -1,6 +1,6 @@
 # ESROID
 
-> Open-source cycling power pacing for Garmin Connect IQ, MIT licensed code. A rainbow gauge, freely chosen target watts, manual or lap-stepped programs. Version v0.8.4-oss.2 is an experimental public beta. Download the matching device ZIP from https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2; physical and official simulator validation remain pending.
+> Open-source cycling power pacing for Garmin Connect IQ, MIT licensed code. A rainbow gauge, freely chosen target watts, manual or lap-stepped programs. Version v0.8.6-oss.1 is the current source beta (host-tested, not yet SDK-compiled). v0.8.4-oss.2 is the previous experimental binary beta. Download the matching device ZIP from https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2; physical and official simulator validation remain pending.
 
 ## Start here
 - [Overview and Ask your AI](README.md)
@@ -10,8 +10,8 @@
 - [Evidence and testing status](VALIDATION.md)
 
 ## Device-specific guides
-- [Garmin Edge 540](Garmin/Edge540/README.md): compiled candidate; physical and official simulator testing pending.
-- [Garmin Edge 1050](Garmin/Edge1050/README.md): compiled candidate; physical and official simulator testing pending.
+- [Garmin Edge 540](Garmin/Edge540/README.md): previous 0.8.4 compiled candidate; physical and official simulator testing pending.
+- [Garmin Edge 1050](Garmin/Edge1050/README.md): previous 0.8.4 compiled candidate; physical and official simulator testing pending.
 - [Garmin fēnix 3](Garmin/Fenix3/README.md): proposed port only, local compile probe blocked, no binary.
 
 ## Developer resources

@@ -1,6 +1,6 @@
 # ESROID
 
-**Open Source · MIT** | **Garmin Connect IQ** | **v0.8.4-oss.2 (public beta)**
+**Open Source · MIT** | **Garmin Connect IQ** | **v0.8.6-oss.1 (source beta)**
 
 **Open-source cycling power pacing for Garmin Connect IQ.**
 
@@ -33,13 +33,15 @@ Compatible with AI assistants that can read repository documentation, or accept 
 
 ## Devices
 
-| Device | Beta download |
+**Latest source: 0.8.6 OSS1.** The new source passes all ten host test suites, but has not yet been compiled with the Garmin SDK or tested on either device. Build it locally using [CONTRIBUTING.md](CONTRIBUTING.md). The downloadable ZIPs below are the previous binary beta, not 0.8.6.
+
+| Device | Previous beta download (v0.8.4-oss.2) |
 |---|---|
 | [Garmin Edge 540](Garmin/Edge540/README.md) | [Edge 540 ZIP](https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge540.zip) |
 | [Garmin Edge 1050](Garmin/Edge1050/README.md) | [Edge 1050 ZIP](https://github.com/bergerrjf/ESROID/releases/download/v0.8.4-oss.2/ESROID-v0.8.4-oss.2-Edge1050.zip) |
 | [Garmin fēnix 3](Garmin/Fenix3/README.md) | Planned — compile probe blocked |
 
-**Experimental beta:** both binaries compiled successfully and all host tests passed; the exact public OSS.2 builds have not yet been tested on physical devices or in the official Garmin simulator. Keep a working Garmin screen as backup and test while stationary before riding. See [release notes](https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2) and [validation](VALIDATION.md).
+**Previous experimental binary beta:** both binaries compiled successfully and all host tests passed; the exact public OSS.2 builds have not yet been tested on physical devices or in the official Garmin simulator. Keep a working Garmin screen as backup and test while stationary before riding. See [release notes](https://github.com/bergerrjf/ESROID/releases/tag/v0.8.4-oss.2) and [validation](VALIDATION.md).
 
 ## What it does
 
@@ -48,7 +50,8 @@ Compatible with AI assistants that can read repository documentation, or accept 
 - Freely adjustable target power from 50 to 1,000 W.
 - Lap-controlled power programs.
 - Next-target preview in Modern mode.
-- Heart rate, average power, normalized power and lap time.
+- Heart rate, lap average power and lap time; Modern also shows lap normalized power, which starts after 30 valid consecutive samples.
+- Configurable, independently saved Wechsel High/Low power targets (defaults 295/160 W).
 - Optional power-meter correction, disabled by default.
 - No subscription, account or internet connection required.
 
@@ -64,7 +67,7 @@ Manual mode and additional programs are also available. The chart colors represe
 
 ## Quick start
 
-1. Download and unzip the beta ZIP for your exact Garmin model. Verify the SHA-256 checksum in the ZIP.
+1. Download and unzip the previous binary beta ZIP for your exact Garmin model. Verify the SHA-256 checksum in the ZIP.
 2. Copy the PRG file to GARMIN/APPS.
 3. Restart your Garmin.
 4. Add ESROID as a full-screen Connect IQ data field.
@@ -79,7 +82,7 @@ ESROID is written in Monkey C. All Garmin variants share a common source codebas
 
 Contributions, new device ports and bug reports are welcome.
 
-[Source code](source/) · [Build instructions](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+[Source code](source/) · [Build instructions](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.cff)
 
 ## License
 

@@ -14,6 +14,7 @@ abstract: >-
   Garmin Connect IQ.
 repository-code: "https://github.com/bergerrjf/ESROID"
 url: "https://github.com/bergerrjf/ESROID"
+version: "0.8.6-oss.1"
 license: MIT
 keywords:
   - cycling

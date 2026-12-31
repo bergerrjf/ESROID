@@ -41,7 +41,7 @@ function run(dev,w,h,classic,power,theme,lap='8:24'){
   if(power===null){assert.equal(frames.length,3);assert.equal(frames[0].r[0],w/2-6*k);assert.equal(frames[0].r[2],13*k);assert(text.some(t=>t.s==='--'));}
   else {assert.equal(frames.length,0);assert.equal(rects.at(-2).r[2],13*k);assert.equal(rects.at(-1).r[2],9*k);}
   if(classic&&!theme){assert(text.some(t=>t.s==='TARGET W' && ff[t.f]));assert(text.some(t=>t.s==='LAP TIME' && ff[t.f]));}
-  if(!classic){assert.equal(polygons.length,1);assert.equal(polygons[0][0][0],w/2);assert(text.some(t=>t.s==='NEXT 300 W'));}
+  if(!classic){assert.equal(polygons.length,1);assert.equal(polygons[0][0][0],w/2);assert(text.some(t=>t.s==='NEXT 300 W'));assert(text.some(t=>t.s==='LAP AVP'));assert(text.some(t=>t.s==='LAP NP'));}
  }else renderer.box(dc,0,0,w,h,'POWER W',power===null?'--':String(power));
  for(const {r} of [...rects,...frames]){assert(r[2]>0&&r[3]>0);assert(r[0]>=0&&r[1]>=0&&r[0]+r[2]<=w&&r[1]+r[3]<=h);}
  for(const a of text){

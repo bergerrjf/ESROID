@@ -19,5 +19,7 @@ function check(value,title='POWER W'){
 }
 check(206);check(null);check(0);check(900,'CORR W');
 assert(s.includes('face.classicGauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgLap()'));
-assert(s.includes('face.gauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgRide()'));
+assert(s.includes('face.gauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgLap()'));
+assert(s.includes('smooth,hr,e.avgLap(),cfg[3]==1?"CORR W":"POWER W",e.np,currentPlan().nextValue()'));
+assert(s.includes('"LAP AVP"')&&s.includes('"LAP NP"'));
 console.log('Original Courier full-screen geometry, lap power, hollow needle and Modern routing passed');

@@ -1,4 +1,17 @@
-# Validation — v0.8.4-oss.2
+# Validation — v0.8.6-oss.1
+
+All ten host test suites passed for the new source, including lap NP reset, valid-window behavior, lap average, editable and persistent Wechsel targets, Steps default, correction and display regression tests. Host preview generated; not a native device screenshot.
+
+| Level | Edge 540 | Edge 1050 |
+|---|---|---|
+| Host tests / render | pass | pass |
+| Garmin SDK compiler | not run | not run |
+| Official Garmin simulator | not run | not run |
+| Physical device | pending | pending |
+
+No 0.8.6 public binaries are distributed yet. Before stable release, additionally verify Wechsel High/Low auto-save and LAP NP reset (blank until 30 consecutive valid samples), in Modern, and verify lap AVP in both displays. Apply the device gates below to the new exact binaries once compiled.
+
+## Historical evidence — v0.8.4-oss.2
 
 Built locally with Garmin Connect IQ SDK 9.3.1 and genuine local Edge 540 and Edge 1050 device packages. Both commands reported BUILD SUCCESSFUL, no warnings. The exact pre-release PRGs are distributed as beta release assets (not tracked in Git). Their checksums are recorded in the device documentation.
 

@@ -136,7 +136,7 @@ class Panel extends WatchUi.DataField {
             if (face.useCourier) {
                 face.classicGauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgLap(),cfg[3]==1?"CORR W":"POWER W");
             } else {
-                face.gauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgRide(),cfg[3]==1?"CORR W":"POWER W",e.np,currentPlan().nextValue());
+                face.gauge(dc,w,h,fg,face.clock(timer-lapStart),gaugeTarget(),smooth,hr,e.avgLap(),cfg[3]==1?"CORR W":"POWER W",e.np,currentPlan().nextValue());
             }
         } else {
             face.box(dc,0,0,w,h,cfg[3]==1?"CORR W":"POWER W",face.num(smooth));
@@ -311,8 +311,8 @@ class GaugeFace {
         if (nextW!=null) {
             drawFit(dc,labels,2,mid,h*67/322,center-4,h*15/322,"NEXT "+nextW.toString()+" W");
         }
-        drawFit(dc,labels,0,side/2,h*24/322,side-4,h*15/322,"AVP");
-        drawFit(dc,labels,0,w-side/2,h*24/322,side-4,h*15/322,"NP");
+        drawFit(dc,labels,0,side/2,h*24/322,side-4,h*15/322,"LAP AVP");
+        drawFit(dc,labels,0,w-side/2,h*24/322,side-4,h*15/322,"LAP NP");
         drawFit(dc,big,1,side/2,h*39/322,side-4,h*55/322,num(avg));
         drawFit(dc,big,1,w-side/2,h*39/322,side-4,h*55/322,num(np));
         // Fixed target indicator: upward arrow, centred on the green band.

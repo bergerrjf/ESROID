@@ -5,16 +5,22 @@ class Watts {
     var pos,count,sum30,fourth,windows,np;
     function initialize() {
         ring=new [30];
-        windows=0; fourth=0.0d; np=null; ride=0.0d; rn=0;
-        gap(); resetLap();
+        ride=0.0d; rn=0;
+        resetLap();
     }
     function gap() {
         pos=0; count=0; sum30=0.0d;
     }
-    function resetLap() { lap=0.0d; ln=0; }
+    // Both displayed statistics belong to the current lap. No rolling
+    // window or fourth-power accumulator may cross a lap boundary.
+    function resetLap() {
+        lap=0.0d; ln=0;
+        windows=0; fourth=0.0d; np=null;
+        gap();
+    }
     function add(w) { 
         lap+=w; ln++; ride+=w; rn++;
-        // Keep ride NP across lap boundaries. A gap breaks only the current window.
+        // Lap NP uses complete 30-s windows. A gap breaks only the current window.
         if (count==30) { sum30-=ring[pos]; } else { count++; }
         ring[pos]=w;
         sum30+=w;

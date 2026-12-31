@@ -7,12 +7,12 @@ Common source/ contains the power engine, display, settings and programs.
 - manifest.xml and monkey.jungle: two supported targets with their resource paths.
 
 ## Build locally
-Install the official [Connect IQ SDK Manager](https://developer.garmin.com/connect-iq/sdk/), a supported Java runtime and device packages. Builds were verified with SDK 9.3.1. SDK files and packages are local dependencies and not distributed.
+Install the official [Connect IQ SDK Manager](https://developer.garmin.com/connect-iq/sdk/), a supported Java runtime and device packages. The preceding v0.8.4-oss.2 builds were verified with SDK 9.3.1. The current v0.8.6-oss.1 source has passed host tests but has not yet been compiled with the SDK. SDK files and packages are local dependencies and not distributed.
 
 ### Windows, macOS, Linux with VS Code
 1. Install Visual Studio Code and Garmin's Monkey C extension; open repository folder. Install SDK and matching device through SDK Manager.
 2. Configure or generate a Connect IQ developer key using the extension; keep outside repo and never share it.
-3. Command palette (Ctrl+Shift+P / Cmd+Shift+P) → Monkey C: Build for Device → exact device → separate output directory per model. The project is named ESROID 0.8.4 OSS2. If wizard uses different filename, rename its PRG to ESROIDOSS.prg. If missing another device package, install both declared Edge packages or use shell script with a single target on Unix.
+3. Command palette (Ctrl+Shift+P / Cmd+Shift+P) → Monkey C: Build for Device → exact device → separate output directory per model. The project is named ESROID 0.8.6 OSS1. If wizard uses different filename, rename its PRG to ESROIDOSS.prg. If missing another device package, install both declared Edge packages or use shell script with a single target on Unix.
 4. Use resulting PRG with INSTALL.md. Signing with a different key is not a guaranteed in-place update.
 
 ### macOS/Linux shell

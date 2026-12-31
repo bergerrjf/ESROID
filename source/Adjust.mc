@@ -13,11 +13,13 @@ function displayValue(k,v) {
 }
 function settingName(k) {
     if (k==7) { return "Target"; }
+    if (k==11) { return "Wechsel High"; }
+    if (k==12) { return "Wechsel Low"; }
     var names=["Gain","Offset","q x 1M","Correction"];
     return names[k];
 }
 function boundedValue(k,v) {
-    if (k==7) { return v<50?50:(v>1000?1000:v); }
+    if (k==7 || k==11 || k==12) { return v<50?50:(v>1000?1000:v); }
     var low=[700,-3000,-150,0,50];
     var high=[1200,3000,150,1,700];
     if (v<low[k]) { return low[k]; }
@@ -34,9 +36,11 @@ class EditSettings extends WatchUi.Menu2InputDelegate {
         var p=activeProfile();
         profile=p[0]; profileName=p[1];
         cfg=profileCalibration(profile);
-        menu=new WatchUi.Menu2({:title=>"ESROID 0.8.4 OSS2"});
+        menu=new WatchUi.Menu2({:title=>"ESROID 0.8.6 OSS1"});
         menu.addItem(new WatchUi.MenuItem("Target W",displayValue(7,gaugeTarget()),7,null));
         menu.addItem(new WatchUi.MenuItem("Program",currentPlan().name(),9,null));
+        menu.addItem(new WatchUi.MenuItem("Wechsel High W",displayValue(11,currentPlan().wechselValue(0)),11,null));
+        menu.addItem(new WatchUi.MenuItem("Wechsel Low W",displayValue(12,currentPlan().wechselValue(1)),12,null));
         menu.addItem(new WatchUi.MenuItem("Display style",styleLabel(),8,null));
         for (var i=0;i<4;i++) {
             var k=i;
@@ -48,9 +52,15 @@ class EditSettings extends WatchUi.Menu2InputDelegate {
     function refresh() {
         for (var i=0;i<4;i++) {
             var k=i;
-            menu.getItem(i+3).setSubLabel(displayValue(k,cfg[k]));
+            menu.getItem(i+5).setSubLabel(displayValue(k,cfg[k]));
         }
-        menu.getItem(2).setSubLabel(styleLabel());
+        menu.getItem(4).setSubLabel(styleLabel());
+        WatchUi.requestUpdate();
+    }
+    function refreshWechsel() {
+        menu.getItem(0).setSubLabel(displayValue(7,gaugeTarget()));
+        menu.getItem(2).setSubLabel(displayValue(11,currentPlan().wechselValue(0)));
+        menu.getItem(3).setSubLabel(displayValue(12,currentPlan().wechselValue(1)));
         WatchUi.requestUpdate();
     }
     function setCalibration(k,v) {
@@ -61,7 +71,7 @@ class EditSettings extends WatchUi.Menu2InputDelegate {
         var saved=saveProfileCalibration(profile,cfg);
         if (!saved) {
             cfg=profileCalibration(profile);
-            menu.getItem(8).setSubLabel("Not saved: check profile");
+            menu.getItem(10).setSubLabel("Not saved: check profile");
         }
         refresh();
         return saved;
@@ -78,6 +88,9 @@ class EditSettings extends WatchUi.Menu2InputDelegate {
         } else if (k==7) {
             var targetEdit=new EditNumber(self,k,gaugeTarget());
             WatchUi.pushView(targetEdit.menu,targetEdit,WatchUi.SLIDE_IMMEDIATE);
+        } else if (k==11 || k==12) {
+            var wechselEdit=new EditNumber(self,k,currentPlan().wechselValue(k-11));
+            WatchUi.pushView(wechselEdit.menu,wechselEdit,WatchUi.SLIDE_IMMEDIATE);
         } else if (k==6) {
             cfg=defaults();
             saveCalibration();
@@ -103,6 +116,11 @@ class EditNumber extends WatchUi.Menu2InputDelegate {
             steps(5); steps(25); steps(1);
             return;
         }
+        if (k==11 || k==12) {
+            menu=new WatchUi.Menu2({:title=>settingName(k)+" (auto-save)"});
+            steps(5); steps(25); steps(1);
+            return;
+        }
         menu=new WatchUi.Menu2({:title=>settingName(k)});
         steps(1);
         steps(10);
@@ -124,6 +142,12 @@ class EditNumber extends WatchUi.Menu2InputDelegate {
         if (key==7) {
             currentPlan().adjust(value);
             parent.menu.getItem(0).setSubLabel(label);
+        } else if (key==11 || key==12) {
+            if (!currentPlan().setWechselTarget(key-11,value)) {
+                value=currentPlan().wechselValue(key-11);
+                label="Not saved: "+displayValue(key,value);
+            }
+            parent.refreshWechsel();
         } else {
             if (!parent.setCalibration(key,value)) {
                 value=parent.cfg[key];
@@ -146,7 +170,7 @@ class SettingsHome extends WatchUi.View {
         var align=Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER;
         dc.setColor(Graphics.COLOR_WHITE,Graphics.COLOR_BLACK);
         dc.clear();
-        dc.drawText(x,y-104*k,heading,"ESROID 0.8.4 OSS2",align);
+        dc.drawText(x,y-104*k,heading,"ESROID 0.8.6 OSS1",align);
         dc.drawText(x,y-76*k,detail,profileLabel(),align);
         dc.drawText(x,y-48*k,detail,currentPlan().name()+" "+gaugeTarget().toString()+" W",align);
         dc.drawText(x,y-16*k,detail,styleLabel(),align);
